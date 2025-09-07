@@ -1,0 +1,511 @@
+{
+  "app": {
+    "title": "Smart Queue Management",
+    "subtitle": "Efficient public service management for the modern era"
+  },
+  "nav": {
+  "home": "Home",
+  "book": "Book Appointment",
+  "mine": "My Appointments",
+  "admin": "Admin Dashboard",
+  "logout": "Logout",
+  "about": "About Us",
+  "contact": "Contact Us",
+  "passwordSettings": "Password Settings",
+  "messages": "Messages"
+}
+,
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "username": "Username",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone Number",
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your account",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Sign up to join SmartQueue",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "registerSuccess": "Account created successfully!",
+    "registerFailed": "Registration failed"
+  },
+  "booking": {
+    "title": "Book New Appointment",
+    "service": "Select Service",
+    "datetime": "Appointment Date & Time",
+    "priority": "Priority Level",
+    "notes": "Additional Notes",
+    "book": "Book Appointment",
+    "success": "Appointment booked successfully!",
+    "priorities": {
+      "NORMAL": "Normal",
+      "ELDERLY": "Elderly",
+      "DISABLED": "Disabled",
+      "EMERGENCY": "Emergency"
+    }
+  },
+  "appointments": {
+    "title": "My Appointments",
+    "token": "Token",
+    "service": "Service",
+    "datetime": "Date & Time",
+    "priority": "Priority",
+    "status": "Status",
+    "waitTime": "Wait Time",
+    "estimatedCompletion": "Est. Completion",
+    "notes": "Notes",
+    "noAppointments": "No appointments found",
+    "statuses": {
+      "SCHEDULED": "Scheduled",
+      "WAITING": "Waiting",
+      "IN_PROGRESS": "In Progress",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No Show"
+    }
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "analytics": "Analytics",
+    "totalToday": "Total Today",
+    "totalAllTime": "All Time",
+    "completedToday": "Completed Today",
+    "currentQueue": "Current Queue",
+    "allAppointments": "All Appointments",
+    "citizen": "Citizen",
+    "updateStatus": "Update Status"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{first}} {{last}}!",
+    "subtitleCitizen": "Manage your appointments and book new ones",
+    "subtitleAdmin": "Monitor queue status and manage appointments",
+    "actions": {
+      "book": {
+        "title": "Book Appointment",
+        "subtitle": "Schedule a new service"
+      },
+      "mine": {
+        "title": "My Appointments",
+        "subtitle": "View your bookings"
+      },
+      "edit": {
+        "title": "Edit Profile",
+        "subtitle": "Update your information"
+      },
+      "password": {
+        "title": "Password",
+        "subtitle": "Change your password"
+      }
+    },
+    "updateProfile": "Update Profile",
+    "profileUpdateSuccess": "Profile updated successfully!",
+    "profileUpdateFailed": "Failed to update profile",
+    "recentAppointments": "Recent Appointments",
+    "viewAll": "View all",
+    "loadingAppointments": "Loading appointments...",
+    "noAppointmentsTitle": "No appointments yet",
+    "noAppointmentsSubtitle": "Get started by booking your first appointment",
+    "estimatedWait": "Estimated wait: {{minutes}} minutes"
+  },
+  "home": {
+    "hero": {
+      "titleTop": "Smart Queue",
+      "titleBottom": "Management",
+      "subtitle": "Skip the wait with AI-powered appointment booking. Get accurate wait time predictions and seamless service delivery.",
+      "getStarted": "Get Started Free",
+      "learnMore": "Learn More",
+      "imageAlt": "Citizens using an online appointment booking system"
+    },
+    "stats": {
+      "items": [
+        {
+          "label": "Appointments Booked"
+        },
+        {
+          "label": "Customer Satisfaction"
+        },
+        {
+          "label": "Average Wait Reduction"
+        },
+        {
+          "label": "System Availability"
+        }
+      ]
+    },
+    "features": {
+      "title": "Why Choose Smart Queue?",
+      "subtitle": "Experience the future of appointment booking with cutting-edge technology and user-centric design.",
+      "items": [
+        {
+          "title": "AI-Powered Predictions",
+          "description": "Machine learning algorithms predict accurate wait times based on historical data and current queue status."
+        },
+        {
+          "title": "Real-time Updates",
+          "description": "Get instant notifications about your appointment status and queue position updates."
+        },
+        {
+          "title": "Priority Management",
+          "description": "Special priority handling for elderly, disabled, and emergency cases with dedicated queues."
+        },
+        {
+          "title": "Multi-language Support",
+          "description": "Available in English, Sinhala, and Tamil to serve all communities effectively."
+        },
+        {
+          "title": "Secure & Private",
+          "description": "Your personal information is protected with enterprise-grade security and encryption."
+        },
+        {
+          "title": "Lightning Fast",
+          "description": "Book appointments in seconds with our streamlined interface and optimized performance."
+        }
+      ]
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Simple steps to book your appointment and skip the queue",
+      "steps": [
+        {
+          "number": "1",
+          "title": "Choose Service",
+          "description": "Select the government service or healthcare appointment you need from our comprehensive list."
+        },
+        {
+          "number": "2",
+          "title": "Pick Time Slot",
+          "description": "Our AI suggests the best available time slots with accurate wait time predictions."
+        },
+        {
+          "number": "3",
+          "title": "Arrive & Serve",
+          "description": "Arrive at your scheduled time, show your token, and get served without the wait."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "What Our Users Say",
+      "subtitle": "Join thousands of satisfied users who've transformed their service experience",
+      "items": [
+        {
+          "name": "Priya Perera",
+          "role": "Government Employee",
+          "content": "The AI predictions are incredibly accurate. I saved hours of waiting time!"
+        },
+        {
+          "name": "Dr. Rajesh Kumar",
+          "role": "Healthcare Professional",
+          "content": "This system has revolutionized how we manage patient appointments."
+        },
+        {
+          "name": "Amara Silva",
+          "role": "Senior Citizen",
+          "content": "Easy to use interface and priority booking made my experience seamless."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Skip the Queue?",
+      "subtitle": "Join thousands of users who have already transformed their service experience. Start booking smarter appointments today.",
+      "createAccount": "Create Free Account",
+      "contactSales": "Contact Sales"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About Smart Queue Management",
+      "subtitle": "We're revolutionizing public service delivery through intelligent queue management and AI-powered appointment booking systems."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "p1": "To eliminate unnecessary waiting times and improve the quality of public service delivery through innovative technology solutions. We believe that every citizen deserves efficient, dignified, and accessible government services.",
+      "p2": "By combining artificial intelligence, user-centered design, and deep understanding of public service challenges, we create solutions that benefit both citizens and service providers.",
+      "cards": {
+        "time": {
+          "title": "Time Efficiency",
+          "desc": "Reduce waiting times by up to 70%"
+        },
+        "experience": {
+          "title": "Better Experience",
+          "desc": "Improved citizen satisfaction"
+        },
+        "ai": {
+          "title": "AI Powered",
+          "desc": "Smart predictions and insights"
+        },
+        "security": {
+          "title": "Secure & Private",
+          "desc": "Enterprise-grade security"
+        }
+      }
+    },
+    "values": {
+      "title": "Our Core Values",
+      "subtitle": "The principles that guide everything we do and every decision we make",
+      "userCentric": {
+        "title": "User-Centric Design",
+        "desc": "Every feature is designed with the user experience in mind, ensuring accessibility and ease of use for all."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "desc": "We leverage cutting-edge AI and machine learning to provide accurate predictions and smart solutions."
+      },
+      "trustSecurity": {
+        "title": "Trust & Security",
+        "desc": "Your data is protected with enterprise-grade security measures and complete privacy compliance."
+      },
+      "efficiency": {
+        "title": "Efficiency",
+        "desc": "We eliminate waste and optimize processes to save time for both service providers and citizens."
+      }
+    },
+    "story": {
+      "title": "Our Story",
+      "p1": "Smart Queue Management was born from a simple observation: millions of citizens waste countless hours waiting in queues for essential government services.",
+      "p2": "In 2023, our team of technologists, designers, and public service experts came together with a shared vision—to transform how citizens interact with government services through technology.",
+      "p3": "Today, we're proud to serve over 50,000 citizens across Sri Lanka, helping them save time, reduce stress, and access services more efficiently than ever before.",
+      "award": "Winner of the 2024 Digital Government Innovation Award"
+    },
+    "team": {
+      "title": "Meet Our Leadership Team",
+      "subtitle": "Experienced professionals dedicated to transforming public service delivery",
+      "roles": {
+        "cto": "Chief Technology Officer",
+        "headProduct": "Head of Product",
+        "uxDirector": "UX Design Director"
+      }
+    },
+    "impact": {
+      "title": "Our Impact",
+      "subtitle": "Real numbers that demonstrate our commitment to improving public service delivery",
+      "metrics": {
+        "citizensServed": "Citizens Served",
+        "satisfactionRate": "Satisfaction Rate",
+        "avgTimeSaved": "Average Time Saved",
+        "uptime": "System Uptime"
+      }
+    },
+    "future": {
+      "title": "Looking Forward",
+      "subtitle": "Our vision for the future of public service delivery",
+      "items": {
+        "nationwide": {
+          "title": "Nationwide Expansion",
+          "desc": "Expanding to all government departments and healthcare facilities across Sri Lanka."
+        },
+        "advancedAI": {
+          "title": "Advanced AI Integration",
+          "desc": "More sophisticated models for higher accuracy and personalization."
+        },
+        "mobileFirst": {
+          "title": "Mobile-First Experience",
+          "desc": "Native mobile apps to make our services even more accessible."
+        },
+        "integrations": {
+          "title": "Integration Ecosystem",
+          "desc": "Seamless integrations with government systems and third-party providers."
+        },
+        "accessibility": {
+          "title": "Accessibility Features",
+          "desc": "Enhancing accessibility for citizens with diverse needs and abilities."
+        },
+        "international": {
+          "title": "International Expansion",
+          "desc": "Sharing our expertise and technology globally to improve public services."
+        }
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Get in Touch",
+      "subtitle": "Have questions about our services? Need technical support? We're here to help you every step of the way."
+    },
+    "cards": {
+      "email": {
+        "title": "Email Us",
+        "desc": "Send us an email anytime"
+      },
+      "phone": {
+        "title": "Call Us",
+        "desc": "Mon–Fri 8:00 AM – 6:00 PM"
+      },
+      "colombo": {
+        "title": "Colombo Office",
+        "desc": "Sri Lanka"
+      },
+      "jaffna": {
+        "title": "Jaffna Office",
+        "desc": "Northern Province, Sri Lanka"
+      }
+    },
+    "form": {
+      "title": "Send us a Message",
+      "subtitle": "Fill out the form below and we'll get back to you within 24 hours.",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "category": "Category",
+      "categoryPlaceholder": "Select category...",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "Please describe your inquiry in detail...",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "depts": {
+      "title": "Contact Departments",
+      "support": {
+        "title": "Customer Support",
+        "desc": "General inquiries and technical support"
+      },
+      "offices": {
+        "title": "Regional Offices",
+        "desc": "Colombo office inquiries"
+      },
+      "tech": {
+        "title": "Technical Support",
+        "desc": "Technical issues and system problems"
+      }
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "q1": {
+        "q": "How accurate are the wait time predictions?",
+        "a": "Our AI-powered system achieves 85–90% accuracy by analyzing historical data, current queue status, and other factors."
+      },
+      "q2": {
+        "q": "Can I cancel or reschedule my appointment?",
+        "a": "Yes. You can cancel or reschedule up to 2 hours before the scheduled time via your dashboard."
+      },
+      "q3": {
+        "q": "Is the system available 24/7?",
+        "a": "Yes, the online booking runs 24/7. Physical locations follow regular business hours."
+      },
+      "q4": {
+        "q": "How do I get priority booking?",
+        "a": "Priority is available for elderly citizens (65+), persons with disabilities, and emergencies. Choose the correct priority when booking."
+      }
+    },
+    "map": {
+      "title": "Visit Our Office",
+      "subtitle": "We are located in Colombo. Easily accessible by public transport.",
+      "colomboDesc": "Our main office in Colombo provides comprehensive support for all services.",
+      "jaffnaDesc": "Our Jaffna regional office serves the Northern Province with dedicated support.",
+      "directions": "Get Directions"
+    },
+    "emergency": {
+      "title": "Emergency Support",
+      "subtitle": "For urgent technical issues or system outages"
+    },
+    "toasts": {
+      "success": "Message sent successfully! We'll get back to you within 24 hours.",
+      "error": "Failed to send message. Please try again."
+    }
+  },
+  "messages": {
+    "title": "Contact Messages",
+    "subtitle": "Manage all customer inquiries and feedback",
+    "refresh": "Refresh",
+    "loadFailed": "Failed to load messages",
+    "updateFailed": "Failed to update message status",
+    "markedResolved": "Message marked as resolved",
+    "markedPending": "Message marked as pending",
+    "searchLabel": "Search Messages",
+    "searchPlaceholder": "Search by name, email, or subject...",
+    "searchAria": "Search messages",
+    "filterLabel": "Filter by Status",
+    "filterAll": "All Messages",
+    "filterPending": "Pending",
+    "filterResolved": "Resolved",
+    "emptyTitle": "No messages found",
+    "emptySearch": "Try adjusting your search terms",
+    "emptyDefault": "No contact submissions yet",
+    "markResolved": "Mark as resolved",
+    "markPending": "Mark as pending",
+    "statsTitle": "Message Statistics",
+    "statsTotal": "Total Messages",
+    "statsPending": "Pending",
+    "statsResolved": "Resolved",
+    "statsUnique": "Unique Contacts",
+    "category": {
+      "general": "General",
+      "technical": "Technical",
+      "colombo": "Colombo Office",
+      "feedback": "Feedback",
+      "billing": "Billing",
+      "sales": "Sales",
+      "other": "Other"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saveChanges": "Save Changes",
+    "saving": "Saving...",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "minutes": "minutes",
+    "hours": "hours",
+    "days": "days",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "support": "Support",
+    "allRightsReserved": "All rights reserved."
+  },
+  "validations": {
+    "firstNameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email",
+    "usernameRequired": "Username is required",
+    "usernameMin": "At least 3 characters",
+    "phoneInvalid": "Invalid phone number",
+    "passwordRequired": "Password is required",
+    "passwordMin": "At least 8 characters",
+    "confirmPasswordRequired": "Please confirm your password",
+    "passwordsMismatch": "Passwords do not match",
+    "nameRequired": "Name is required",
+    "categoryRequired": "Please select a category",
+    "subjectRequired": "Subject is required",
+    "messageRequired": "Message is required",
+    "messageMin": "Message must be at least 10 characters"
+  },
+  "aria": {
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "placeholders": {
+    "firstName": "Enter your first name",
+    "lastName": "Enter your last name",
+    "email": "Enter your email",
+    "phone": "Enter your phone number"
+  },
+  "footer": {
+    "title": "Smart Queue Management",
+    "subtitle": "Efficient Appointment Booking System",
+    "description": "Revolutionizing queue management with AI-powered wait time predictions and seamless appointment booking for government services and healthcare.",
+    "quickLinks": "Quick Links",
+    "home": "Home",
+    "about": "About Us",
+    "contact": "Contact",
+    "login": "Login",
+    "contactInfo": "Contact Info",
+    "email": "info@smartqueue.gov.lk",
+    "phone": "+94 11 234 5678",
+    "location": "Colombo, Sri Lanka",
+    "copyright": "© 2024 Smart Queue Management System. All rights reserved."
+  }
+}
